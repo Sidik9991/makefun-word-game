@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LETTERDRIFT — spell fast, your letters keep drifting</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>LETTERDRIFT</h1>
+    <p class="tagline">Spell fast — your letters keep drifting.</p>
+  </header>
+
+  <section id="scorebar" aria-label="Score">
+    <div class="stat"><span class="label">SCORE</span><span class="value" id="score">0</span></div>
+    <div class="stat"><span class="label">CAST</span><span class="value" id="cast">1 / 10</span></div>
+    <div class="stat"><span class="label">BEST WORD</span><span class="value" id="best">—</span></div>
+    <div class="stat"><span class="label">DRIFT CATCHES</span><span class="value" id="catches">0</span></div>
+  </section>
+
+  <section id="board" aria-label="Letter rack">
+    <p class="hint">The gold tile is the <b>drift letter</b> — catch it in your word for <b>×2 points</b>. It mutates after every cast.</p>
+    <div id="rack" role="listbox" aria-label="Letter rack"></div>
+    <div id="drift-arrow" aria-hidden="true">▲ DRIFT</div>
+  </section>
+
+  <section id="playline" aria-label="Word being built">
+    <div id="current-word" aria-live="polite">—</div>
+    <div id="preview"></div>
+  </section>
+
+  <p id="message" role="status" aria-live="polite"></p>
+
+  <section id="actions">
+    <button id="cast-btn" type="button">CAST WORD ⏎</button>
+    <button id="clear-btn" type="button">CLEAR ⎋</button>
+    <button id="pass-btn" type="button">PASS (P)</button>
+  </section>
+
+  <section id="history" aria-label="Words played">
+    <h2>WORDS CAST</h2>
+    <ol id="history-list"></ol>
+  </section>
+
+  <div id="overlay" hidden>
+    <div id="overlay-card"></div>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
