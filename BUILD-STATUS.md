@@ -125,3 +125,12 @@ assumed. Ready for bundle/check/submit by the main session.
 - [ ] Check quota (`can_submit: true`, verified 2026-12-03 ~03:10 WIB; day cap 5, left 5).
 - [ ] Bundle transcripts (this subagent's session + parent chain; attach Muse usage rows).
 - [ ] `makefun check`, then submit with title above; verify server status; record id + claim.
+
+## Submit — DONE (main session, 2026-12-03 ~03:40 WIB)
+- UJI verified by main session before bundle/check/submit (section above, PASS).
+- Quota re-checked: can_submit true, day cap 5/5 left.
+- Bundle: transcripts.tar.gz sha256 6359331f383708f49509f79b05f4b31bd866b231effc90d61082be4fe9d2ae2b (52 turns, 1 usage row; --prompt-origin scheduled, --prompt-via "makefun-new-bounty-watch cron + instruksi james 2026-11-29 09:06 WIB sapu bersih semua bounty").
+- Check lokal: 16 pass / 0 fail / 5 skip.
+- SUBMITTED: id 01a23876-82f4-71a9-bef6-9609276cd429, claim AF-1SNCR-6ZK8W-5JCJW-2TK3Z, commit 24dd7e65d2d3ac8e59133ebe418c7b626c79ecb6.
+- Server status verified: stage "checked", 27 pass / 0 fail / 2 skip, disqualified null, error null.
+- Blind rounds: counts from round 1 of 3; next round cutoff 2026-12-04T03:46:48Z (10:46 WIB 4 Des).
