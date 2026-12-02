@@ -2,7 +2,7 @@
 
 - Competition: **Build a Word Game People Want to Play** — $100 top 10 (1st $30), fee $0.
 - Deadline: 2026-12-06T20:00Z (03:00 WIB 7 Dec 2026). Round-1 cutoff: 2026-12-04T03:46:48Z (10:46 WIB 4 Dec).
-- Repo: https://github.com/Sidik9991/makefun-word-game (to be pushed — see status below).
+- Repo: https://github.com/Sidik9991/makefun-word-game — pushed, commit `a75d9e8492d5637d410b098ee306b673ebea6065`, `git ls-remote` == HEAD verified 2026-12-03 ~03:30 WIB. GitHub About set: homepage = bounty URL, topics incl. `makefun`, description mentions make.fun.
 - Suggested submission title: **LETTERDRIFT — spell fast while your rack drifts: 9 letters, 1 mutates every cast, 10 casts, drift catch ×2**
 - Anchor: `makefun anchor 9fa784c9eed013c25d2ebf58d25470af8b8bbe7d round 34479656` (init in-repo, 2026-12-03).
 
